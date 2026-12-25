@@ -1,5 +1,7 @@
 # Watercolors-English-Translation
 
+BUY THE GAME: https://store.steampowered.com/app/4389120/%E6%B0%B4%E5%BD%A9%E7%94%BB%E3%81%AF%E6%B0%B4%E5%BA%95%E3%81%AB%E6%B2%88%E3%82%80/
+
 INSTALLATION
 1. Extract this ZIP. Close the game completely.
 2. Run Watercolors_Sink_Beneath_the_Surface_English_Installer.bat.
